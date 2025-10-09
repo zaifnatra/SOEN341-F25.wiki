@@ -1,8 +1,11 @@
 Welcome to the SOEN341-F25 Meeting Minutes wiki!
 
-Thursday October 2, 2025:
+**Thursday October 2, 2025:**
 Discussed for 45 minutes the foundations of our project. This included focusing on completing the landing page for our site (prompting a vistor to log in  as a student, organizer  or adminstrator).
 Once the visitor has logged in to the site, we decided that the site functionalities itself would slightly differ depending on if the user is a student, organizer or administrator. 
 For Sprint 2, we're going to focus on completing the core functionalities of the Organizer, this includes the issues listed in issue #6 (Event Creation, Event Analytics, Tools). 
 The Administrator issues will also begin development this sprint, it will use the Organizer components as a template with its own modifications.
 Brainstormed two potential additional features, the first being for Organizers and allowing them to create a draft/preview of their events before publishing it. The second being an event recommendation for students. 
+
+**Thursday October 9, 2025:**
+Landing page, just make it a login, and you can only use the program if you log in and depending on the type of user, you have a different UI and functionalities. For each different type of user, the navigation bar will only have certain pages available. We would have to restructure our folder paths a little bit, so creating a folder for Students, Organizers and one Admin. So if you're Student: Home, events, Account, help. Organizer: home, events, dashboard, account, help. Admin: no changes, oversees everything, should also assign roles to users. Second feature has begun development with the implementation of dashboard UI. For sprint 3, wrap up admin functionalities and student functionalities.
