@@ -9,3 +9,23 @@ Brainstormed two potential additional features, the first being for Organizers a
 
 **Thursday October 9, 2025:**
 Landing page, just make it a login, and you can only use the program if you log in and depending on the type of user, you have a different UI and functionalities. For each different type of user, the navigation bar will only have certain pages available. We would have to restructure our folder paths a little bit, so creating a folder for Students, Organizers and one Admin. So if you're Student: Home, events, Account, help. Organizer: home, events, dashboard, account, help. Admin: no changes, oversees everything, should also assign roles to users. Second feature has begun development with the implementation of dashboard UI. For sprint 3, wrap up admin functionalities and student functionalities.
+
+**Thursday October 16, 2025:**
+What needs to be done to complete Features(these should all have issues up for it already
+Students:
+Finish search filters.
+Claiming tickets: when a student visits 'my events', they should have the option to press on 'download' to download their ticket to their local device.
+
+Organizer:
+Export list of attendees with their email and status of their ticket (scanned/unscanned)
+
+Administrator:
+Platform Analytics
+Event management
+
+
+What needs to be done that doesn't require coding
+Create milestones for sprint 4 (testing infrastructure + event recommendation feature)
+Architecture + Block Diagram (don't know what they mean by this so I will ask the TA)
+Quality of Code: reformatting our code and adding comments in the document (I will do this)
+Acceptance tests for ALL user stories (issues)
