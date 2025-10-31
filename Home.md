@@ -11,6 +11,9 @@ Brainstormed two potential additional features, the first being for Organizers a
 Landing page, just make it a login, and you can only use the program if you log in and depending on the type of user, you have a different UI and functionalities. For each different type of user, the navigation bar will only have certain pages available. We would have to restructure our folder paths a little bit, so creating a folder for Students, Organizers and one Admin. So if you're Student: Home, events, Account, help. Organizer: home, events, dashboard, account, help. Admin: no changes, oversees everything, should also assign roles to users. Second feature has begun development with the implementation of dashboard UI. For sprint 3, wrap up admin functionalities and student functionalities.
 
 **Thursday October 16, 2025:**
+Reading Week no meeting 
+
+**Thursday October 23, 2025:**
 What needs to be done to complete Features(these should all have issues up for it already
 Students:
 Finish search filters.
@@ -29,3 +32,12 @@ Create milestones for sprint 4 (testing infrastructure + event recommendation fe
 Architecture + Block Diagram (don't know what they mean by this so I will ask the TA)
 Quality of Code: reformatting our code and adding comments in the document (I will do this)
 Acceptance tests for ALL user stories (issues)
+
+**Thursday October 30, 2025:**
+Most of the features have been completed. What's left to be done are small functionalities for organizer accounts, such as requesting permission for other existing events, and exporting a csv of attendees per event. 
+
+Documenting the additional feature with risk , priority and story points for user stories. This is part of planning for sprint 4. 
+
+Design and Architecture === creating a block diagram consistent with the code, this will be based off examples our TA has given us, not at the same complexity. 
+
+Acceptance Testing needs to be completed for user stories. 
